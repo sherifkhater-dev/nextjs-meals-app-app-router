@@ -2,6 +2,14 @@
 
 A recipe-sharing web application built with **Next.js App Router**, allowing users to explore meals, view recipes, and share their own creations with the community.
 
+## 🌐 Live Demo
+[Click Here]()
+
+## 📸 Preview
+
+![nextjs-meals-app-app-router](/images/site.png)
+
+
 ## Features
 
 - Browse and explore shared meals.
