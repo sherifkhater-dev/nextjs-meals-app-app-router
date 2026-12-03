@@ -1,36 +1,122 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NextLevel Food – App Router
+
+A recipe-sharing web application built with **Next.js App Router**, allowing users to explore meals, view recipes, and share their own creations with the community.
+
+## Features
+
+- Browse and explore shared meals.
+- View individual meal details with dynamic routes.
+- Share new meals through a form.
+- Upload meal images to AWS S3.
+- Store meal data using SQLite.
+- Server Actions for form submissions.
+- Form state management using `useActionState`.
+- Submission status handling using `useFormStatus`.
+- Dynamic metadata for individual meal pages.
+- Loading, error, and not-found UI states.
+- Responsive user interface.
+
+## Tech Stack
+
+- Next.js 16 (App Router)
+- React 19
+- JavaScript
+- SQLite
+- better-sqlite3
+- AWS S3
+- CSS Modules
 
 ## Getting Started
 
-First, run the development server:
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/sherifkhater-dev/nextjs-meals-app-app-router.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd nextjs-meals-app-app-router
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure AWS S3
+
+This project uses AWS S3 to store uploaded meal images.
+
+Before running the application:
+
+- Create an S3 bucket.
+- Configure AWS credentials using the AWS SDK's default credential provider chain.
+- Update the bucket name and region in `lib/meals.js`.
+- Update the remote image hostname in `next.config.mjs`.
+- Ensure the bucket permissions allow the application to access the images.
+
+**Note:** Never commit AWS access keys or other sensitive credentials to GitHub.
+
+### 5. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Database
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The application uses SQLite with `better-sqlite3` to store meal information.
 
-## Learn More
+A sample database (`meals.db`) is included in the repository.
 
-To learn more about Next.js, take a look at the following resources:
+To initialize the database manually:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+node initdb.js
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+```text
+├── app/
+│   ├── community/
+│   ├── components/
+│   ├── meals/
+│   ├── layout.js
+│   ├── page.js
+│   └── globals.css
+├── assets/
+├── lib/
+│   ├── actions.js
+│   └── meals.js
+├── public/
+├── initdb.js
+├── meals.db
+├── next.config.mjs
+└── package.json
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Build
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To create a production build:
+
+```bash
+npm run build
+```
+
+To start the production server:
+
+```bash
+npm start
+```
+
+---
+
+**Author:** Sherif Khater
+
+**GitHub:** [sherifkhater-dev](https://github.com/sherifkhater-dev)
