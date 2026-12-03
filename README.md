@@ -7,7 +7,7 @@ A recipe-sharing web application built with **Next.js App Router**, allowing use
 
 ## 📸 Preview
 
-![nextjs-meals-app-app-router](/images/site.png)
+![nextjs-meals-app-app-router](./public/site.png)
 
 
 ## Features
