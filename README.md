@@ -3,7 +3,7 @@
 A recipe-sharing web application built with **Next.js App Router**, allowing users to explore meals, view recipes, and share their own creations with the community.
 
 ## 🌐 Live Demo
-[Click Here]()
+[Click Here](https://nextjs-meals-app-final.vercel.app/)
 
 ## 📸 Preview
 
